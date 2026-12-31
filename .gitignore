@@ -1,0 +1,47 @@
+# Original and generated aura packs
+/original/
+/out/
+/work/
+/discord/
+/src/
+/libs/
+/lint/snippets/
+/tests/load-matrix.md
+*.txt
+
+# Data files and exports
+data/
+exports/
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.json
+*.jsonl
+*.bin
+*.db
+*.sqlite
+*.zip
+*.png
+*.jpg
+*.jpeg
+*.pdf
+
+# Local config and secrets
+config.json
+.env
+.env.*
+*.pem
+*.key
+WTF/
+
+# Caches and editor files
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
